@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { font: 13px system-ui, sans-serif; width: 230px; margin: 12px; color: #222; }
+  h1 { font-size: 15px; margin: 0 0 10px; display: flex; align-items: center; gap: 8px; }
+  h1 img { width: 24px; height: 24px; border-radius: 4px; }
+  label { display: flex; justify-content: space-between; align-items: center; margin: 8px 0; }
+  select { width: 120px; }
+  button { width: 100%; margin-top: 10px; padding: 6px; cursor: pointer; }
+  p { color: #666; font-size: 11px; margin: 10px 0 0; }
+</style>
+</head>
+<body>
+  <h1><img src="icons/icon48.png" alt="">Obamify Everything</h1>
+  <label>Enabled <input type="checkbox" id="enabled"></label>
+  <label>Detail
+    <select id="quality">
+      <option value="64">64×64 (fast)</option>
+      <option value="96">96×96 (sharper)</option>
+    </select>
+  </label>
+  <label>Speed
+    <select id="speed">
+      <option value="1">1× (original)</option>
+      <option value="2">2×</option>
+      <option value="4">4×</option>
+    </select>
+  </label>
+  <button id="replay">Replay animation</button>
+  <p>Algorithm &amp; animation ported from Spu7nix/obamify (MIT).</p>
+  <script src="popup.js"></script>
+</body>
+</html>
